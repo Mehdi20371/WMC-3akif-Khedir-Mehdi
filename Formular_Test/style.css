@@ -1,0 +1,8 @@
+.anmeldung:focus {
+  background-color: lightyellow;
+
+}
+button {
+  font-size: 1.5rem;
+  padding: o.5em;
+}
